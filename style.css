@@ -1,0 +1,130 @@
+body {
+      font-family: Arial, sans-serif;
+      background: #f6f7fb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .signin-container {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 5px;
+      font-size: 24px;
+    }
+
+    p {
+      margin-top: 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .medsos-buttons {
+      display: flex;
+      justify-content: space-between;
+      margin: 15px 0;
+    }
+
+    .medsos-buttons button {
+      width: 48%;
+      border: 1px solid #ccc;
+      background: #fff;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      transition: 0.3s;
+    }
+
+    .medsos-buttons button:hover {
+      background: #f0f0f0;
+    }
+
+    .or {
+      margin: 15px 0;
+      position: relative;
+      text-align: center;
+      color: #777;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .or {
+        flex-grow: 1;
+    }
+
+    form {
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    .password-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .password-row a {
+      font-size: 13px;
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .password-row a:hover {
+      text-decoration: underline;
+    }
+
+    .remember-me {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .remember-me input {
+      margin-right: 5px;
+    }
+
+    .signin-btn {
+      width: 100%;
+      padding: 10px;
+      background: #007bff;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .signin-btn:hover {
+      background: #0056b3;
+    }
